@@ -47,7 +47,7 @@ let count=parseInt(copies.innerHTML);
 
 if(count>0)
 {
-count--;
+count=count-5;
 copies.innerHTML=count;
 }
 else
