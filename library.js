@@ -86,3 +86,7 @@ document.getElementById("issueDate").value="";
 document.getElementById("returnDate").value="";
 
 }
+function overdueAlert()
+{
+alert("Overdue email sent");
+}
