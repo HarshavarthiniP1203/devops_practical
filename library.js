@@ -52,7 +52,7 @@ copies.innerHTML=count;
 }
 else
 {
-alert("No copies available");
+alert("Book unavailable");
 }
 
 }
